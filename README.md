@@ -1,40 +1,34 @@
-# Mi Portfolio Web - Andres Lizarazo
+# andres-lizarazo.github.io
 
-[Ver el sitio en vivo](https://andres-lizarazo.github.io/andres-lizarazo.github.io/)
+Personal site of Andrés Lizarazo, BI & Analytics Manager in Bogotá: https://andres-lizarazo.github.io/
 
-<!-- Opcional: Añade una captura de pantalla o GIF de tu portfolio -->
-<!-- ![Captura de Pantalla del Portfolio](./ruta/a/tu/screenshot.png) -->
+A single static page in English and Spanish. No build step and no external requests: the fonts are served from this repo.
 
-Este repositorio contiene el código fuente de mi sitio web de portfolio personal, donde muestro mis proyectos, habilidades y experiencia.
+## Files
 
-## ✨ Características Principales
+| File | What it holds |
+|---|---|
+| `index.html` | The page, with the English copy |
+| `scripts.js` | The Spanish copy, the language switch, and the current section in the nav |
+| `style.css` | Fonts, color tokens (light and dark), and layout |
+| `404.html` | The page GitHub Pages shows for a missing path |
+| `favicon.svg` | The tab icon |
+| `fonts/` | Source Serif 4 and IBM Plex Sans, under the SIL Open Font License |
 
-*   **Diseño Responsivo:** Adaptable a diferentes tamaños de pantalla (escritorio, tablets, móviles).
-*   **Secciones Clave:**
-    *   Inicio / Acerca de mí
-    *   Experiencia Profesional / Educación 
-    *   Habilidades Técnicas
-    *   Competencias Adicionales
-    *   Proyectos Destacados (con enlaces y descripciones)
-    *   Certificados / Logros
-    *   Formulario de Contacto / Enlaces a Redes Sociales
-*   **Optimización:** (Menciona si has trabajado en velocidad de carga, SEO básico, accesibilidad, etc.)
-*   **Internacionalización (i18n):** (Si tu sitio soporta múltiples idiomas, como mencionaste antes)
-*   [Añade cualquier otra característica distintiva]
+## Editing the copy
 
-## 🚀 Tecnologías Utilizadas
+Every translatable element in `index.html` has a `data-i18n` key. The English text is the element's own content, and the Spanish text is the entry with the same key in `ES` in `scripts.js`. When you add or rename a key, change both files.
 
-*   **Frontend:**
-    *   HTML5
-    *   CSS3
-    *   JavaScript
-*   **Despliegue:**
-    *   GitHub Pages
-*   **Herramientas de Desarrollo:**
-    *   Git & GitHub
-    *   VSCode
+The language follows the visitor's choice, saved in the browser, or else the browser's language.
 
- 🤝 Contribuciones (Opcional)
+## Run locally
 
-Aunque este es un portfolio personal, si encuentras algún error o tienes alguna sugerencia de mejora, ¡no dudes en abrir un *issue* o un *pull request*!
+```bash
+python3 -m http.server 8000
+```
 
+Then open http://localhost:8000.
+
+## Deploy
+
+GitHub Pages publishes the `main` branch from the repository root. A push to `main` updates the live site.

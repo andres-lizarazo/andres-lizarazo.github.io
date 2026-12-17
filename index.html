@@ -1,247 +1,191 @@
-<!DOCTYPE html>
-<html lang="es">
-
+<!doctype html>
+<html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Andrés Lizarazo - Ciencia de Datos</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Andrés Lizarazo · BI &amp; Analytics Manager</title>
+  <meta name="description" content="Andrés Lizarazo, BI &amp; Analytics Manager in Bogotá. Data quality, data management, and reusable data products.">
+  <link rel="canonical" href="https://andres-lizarazo.github.io/">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <meta name="theme-color" content="#FAFAF9" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#1A1A19" media="(prefers-color-scheme: dark)">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://andres-lizarazo.github.io/">
+  <meta property="og:title" content="Andrés Lizarazo · BI &amp; Analytics Manager">
+  <meta property="og:description" content="Data quality, data management, and reusable data products. Bogotá, Colombia.">
+  <meta name="twitter:card" content="summary">
+  <link rel="preload" href="fonts/source-serif-4-600.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/ibm-plex-sans-400.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script src="scripts.js" defer></script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Andrés Lizarazo",
+    "jobTitle": "BI & Analytics Manager",
+    "url": "https://andres-lizarazo.github.io/",
+    "address": { "@type": "PostalAddress", "addressLocality": "Bogotá", "addressCountry": "CO" },
+    "alumniOf": { "@type": "CollegeOrUniversity", "name": "Universidad Nacional de Colombia" },
+    "sameAs": ["https://www.linkedin.com/in/andreslizarazo", "https://github.com/andres-lizarazo"]
+  }
+  </script>
 </head>
-
 <body>
-    <!-- Sección de Bienvenida -->
-    <header class="hero">
-      <nav>
-        <ul>
-          <li><a href="#sobre-mi" id="nav-sobre-mi">Sobre mí</a></li>
-          <li><a href="#experiencia" id="nav-experiencia">Experiencia</a></li>
-          <li><a href="#habilidades" id="nav-habilidades">Habilidades</a></li>
-          <li><a href="#certificaciones" id="nav-certificaciones">Certificaciones</a></li>
-          <li><a href="#contacto" id="nav-contacto">Contacto</a></li>
+  <a class="skip" href="#main" data-i18n="skip">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap">
+      <nav aria-label="Sections">
+        <ul class="nav">
+          <li><a href="#focus" data-i18n="nav.focus">Focus</a></li>
+          <li><a href="#results" data-i18n="nav.results">Results</a></li>
+          <li><a href="#stack" data-i18n="nav.stack">Stack</a></li>
+          <li><a href="#contact" data-i18n="nav.contact">Contact</a></li>
         </ul>
-        <!-- Botón de idioma -->
-        <div class="language-switch-container">
-          <div id="langToggleSwitch" class="language-switch">
-              <div class="lang-option lang-es active">ES</div>
-              <div class="lang-option lang-en">EN</div>
-              <div class="switch-handle"></div>
-          </div>
-        </div>
-
       </nav>
-
-      <div class="header-content">
-        <h1 id="main-title">Hola, soy Andrés Lizarazo</h1>
-        <p id="main-subtitle">Analista de Datos y Científico de Datos</p>
-        <a id="cv-link" href="AndresLizarazo_ResumeES.pdf" class="btn" download>Descargar mi CV en idioma Español</a>
+      <div class="lang" role="group" aria-label="Language">
+        <button type="button" data-lang="es" lang="es" aria-pressed="false">ES</button>
+        <button type="button" data-lang="en" lang="en" aria-pressed="true">EN</button>
       </div>
-    </header>
+    </div>
+  </header>
 
-    <!-- Sección sobre mí -->
-    <section id="sobre-mi">
-        <div class="container">
-            <h2 id="sobre-mi-title">Sobre mí</h2>
-            <p id="sobre-mi-content">Soy Científico de Datos e Ingeniero Industrial. Me apasiona trabajar con grandes volúmenes de datos, optimizar procesos, y aplicar Machine Learning para generar valor en la toma de decisiones estratégicas. Busco continuamente nuevos desafíos para expandir mis conocimientos y contribuir al éxito de proyectos innovadores.</p>
+  <main id="main">
+    <section class="hero" aria-labelledby="name">
+      <div class="wrap">
+        <p class="role" data-i18n="hero.role">BI &amp; Analytics Manager · Bogotá, Colombia</p>
+        <h1 id="name">Andrés Lizarazo</h1>
+        <p class="lead" data-i18n="hero.lead">I make sure every number in a report can be traced back to its source, and I turn single client requests into data products that teams reuse.</p>
+        <p class="sub" data-i18n="hero.sub">5+ years in data across commercial, analytics, and data engineering roles. Today I work between US clients and an analytics team in Bogotá.</p>
+        <div class="actions">
+          <a class="btn" href="mailto:anlizarazope@gmail.com" data-i18n="hero.email">Email me</a>
+          <a href="https://www.linkedin.com/in/andreslizarazo" target="_blank" rel="noopener noreferrer" data-i18n="hero.linkedin">LinkedIn profile</a>
         </div>
+      </div>
     </section>
 
-    <!-- Sección de Experiencia -->
-    <section id="experiencia">
-        <div class="container">
-            <h2 id="experiencia-title">Experiencia</h2>
-            <div class="experiencia-item">
-                <h3 id="exp-ml-company">Mercado Libre Colombia Ltda.</h3>
-                <p class="experiencia-cargo" id="exp-ml-cargo">Analista de datos Comercial (Ago 2021 - Sept 2024)</p>
-                <ul>
-                    <li id="exp-ml-desc1">Gestioné grandes volúmenes de datos para el análisis de ventas y desempeño de portafolio.</li>
-                    <li id="exp-ml-desc2">Aumenté las ventas en un 30% en el portafolio de autopartes mediante análisis de datos dirigido y estrategias de optimización.</li>
-                    <li id="exp-ml-desc3">Lideré la incorporación y el desarrollo comercial de más de 50 tiendas oficiales en la plataforma.</li>
-                </ul>
+    <section class="section" id="focus" aria-labelledby="focus-title">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="num" aria-hidden="true">01</span>
+          <h2 id="focus-title" data-i18n="focus.title">What I focus on</h2>
+        </div>
+        <ul class="rows">
+          <li>
+            <h3 data-i18n="focus.1.t">Data quality</h3>
+            <p data-i18n="focus.1.d">Zero defect reporting. Every dashboard is reconciled against its raw sources before a client sees it.</p>
+          </li>
+          <li>
+            <h3 data-i18n="focus.2.t">Data management</h3>
+            <p data-i18n="focus.2.d">Governance, taxonomy, and metric definitions that mean the same thing in every report.</p>
+          </li>
+          <li>
+            <h3 data-i18n="focus.3.t">Data products</h3>
+            <p data-i18n="focus.3.d">Single client requests become reusable solutions instead of one more custom build.</p>
+          </li>
+          <li>
+            <h3 data-i18n="focus.4.t">Stakeholder alignment</h3>
+            <p data-i18n="focus.4.d">Clear scope, priorities, and communication between clients and technical teams.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" id="results" aria-labelledby="results-title">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="num" aria-hidden="true">02</span>
+          <h2 id="results-title" data-i18n="results.title">Selected results</h2>
+        </div>
+        <ul class="rows results">
+          <li>
+            <span class="figure">+30%</span>
+            <p data-i18n="results.1">Sales growth in a marketplace category, from a strategy I proposed and ran end to end.</p>
+          </li>
+          <li>
+            <span class="figure">−20%</span>
+            <p data-i18n="results.2">Lower inventory loss costs after I improved how damaged goods were recorded in distribution centers.</p>
+          </li>
+          <li>
+            <span class="figure">100M+</span>
+            <p data-i18n="results.3">Records processed by ETL pipelines I built on Google Cloud and BigQuery, drawing on 10+ sources.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" id="stack" aria-labelledby="stack-title">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="num" aria-hidden="true">03</span>
+          <h2 id="stack-title" data-i18n="stack.title">Tools I work with</h2>
+        </div>
+        <div>
+          <dl class="facts">
+            <div>
+              <dt data-i18n="stack.bi">BI &amp; analytics</dt>
+              <dd>Power BI, Tableau, Looker, Excel</dd>
             </div>
-            <!-- Puedes añadir más items de experiencia aquí, dándoles IDs si quieres traducirlos -->
-        </div>
-    </section>
-
-    <!-- Sección de Habilidades -->
-    <section id="habilidades">
-      <div class="container">
-          <h2 id="habilidades-title">Habilidades Técnicas</h2>
-          <div class="skills-categories">
-  
-              <div class="skill-category">
-                  <h3>Lenguajes y Based de datos</h3>
-                  <ul class="skills-items">
-                      <li>Python (Pandas, NumPy, Scipy)</li>
-                      <li>SQL</li>
-                  </ul>
-              </div>
-  
-              <div class="skill-category">
-                  <h3>Machine Learning y Modelado</h3>
-                  <ul class="skills-items">
-                      <li>Frameworks: TensorFlow, Keras, Scikit-Learn</li>
-                      <li>Técnicas: NLP, Modelado Predictivo</li>
-                  </ul>
-              </div>
-  
-              <div class="skill-category">
-                  <h3>Visualización de Datos</h3>
-                  <ul class="skills-items">
-                      <li>Power BI</li>
-                      <li>Tableau</li>
-                      <li>Matplotlib</li>
-                      <li>Seaborn</li>
-                  </ul>
-              </div>
-  
-              <div class="skill-category">
-                  <h3>Cloud (ML)</h3>
-                  <ul class="skills-items">
-                      <li>Azure Machine Learning</li>
-                      <li>AWS Sagemaker (Básico)</li>
-                  </ul>
-              </div>
+            <div>
+              <dt data-i18n="stack.cloud">Cloud &amp; warehousing</dt>
+              <dd>Google Cloud, BigQuery, Azure, PostgreSQL</dd>
             </div>
+            <div>
+              <dt data-i18n="stack.de">Data engineering</dt>
+              <dd>SQL, Python, Pandas, Apache Airflow, n8n</dd>
+            </div>
+            <div>
+              <dt data-i18n="stack.workflow">Workflow</dt>
+              <dd>Git, GitHub, Docker, Jupyter</dd>
+            </div>
+          </dl>
+          <p class="note" data-i18n="stack.note">Currently deepening: the Azure data platform, Spark, and Databricks.</p>
         </div>
+      </div>
     </section>
 
-    <!-- Sección de Competencias Adicionales -->
-    <section id="competencias-adicionales" class="skills-section">
-      <div class="container">
-          <h2 id="competencias-adicionales-title" class="section-title">Competencias Adicionales</h2>
-          <ul class="competencies-list compact-tags"> <!-- Añadimos una clase extra 'compact-tags' para estos estilos -->
-              <li>Comunicación Efectiva (Oral y Escrita)</li>
-              <li>Trabajo en Equipo y Colaboración Interdisciplinaria</li>
-              <li>Resolución Creativa de Problemas</li>
-              <li>Pensamiento Crítico y Analítico</li>
-              <li>Adaptabilidad y Aprendizaje Continuo</li>
-              <li>Gestión de Proyectos (Principios Básicos)</li>
-              <li>Liderazgo de Iniciativas</li>
-              <!-- Añade aquí tus competencias adicionales -->
+    <section class="section" id="background" aria-labelledby="background-title">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="num" aria-hidden="true">04</span>
+          <h2 id="background-title" data-i18n="bg.title">Background</h2>
+        </div>
+        <dl class="facts">
+          <div>
+            <dt data-i18n="bg.edu">Education</dt>
+            <dd data-i18n="bg.edu.v">Industrial Engineer, Universidad Nacional de Colombia</dd>
+          </div>
+          <div>
+            <dt data-i18n="bg.lang">Languages</dt>
+            <dd data-i18n="bg.lang.v">Spanish (native), English (advanced)</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="section" id="contact" aria-labelledby="contact-title">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="num" aria-hidden="true">05</span>
+          <h2 id="contact-title" data-i18n="contact.title">Get in touch</h2>
+        </div>
+        <div>
+          <p class="contact-intro" data-i18n="contact.p">Email is the fastest way to reach me. I'm in Bogotá (GMT−5).</p>
+          <a class="email" href="mailto:anlizarazope@gmail.com">anlizarazope@gmail.com</a>
+          <ul class="links">
+            <li><a href="https://www.linkedin.com/in/andreslizarazo" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+            <li><a href="https://github.com/andres-lizarazo" target="_blank" rel="noopener noreferrer">GitHub</a></li>
           </ul>
+        </div>
       </div>
     </section>
+  </main>
 
-
-    <!-- Sección de Certificaciones -->
-    <section id="certificaciones">
-        <div class="container">
-            <h2 id="certificaciones-title">Certificaciones</h2>
-            <ul class="certifications-list">
-                 <!-- No es necesario ID para cada certificación si no se traducen individualmente, pero podrías añadirlos -->
-                <li>Microsoft Certified: Azure Data Scientist Associate (DP-100) - 2025</li>
-                <li>Data Science Training Program - Geeksforgeeks - 2025</li>
-                <li>Curso de Deep Learning con TensorFlow y Python - Platzi - 2025</li>
-            </ul>
-        </div>
-    </section>
-
-    <section id="portfolio-highlights">
-      <div class="container">
-          <!-- No necesitamos un h2 general para la sección si cada columna tiene su título -->
-          <div class="highlights-grid">
-              
-              <div class="highlight-column tableau-column">
-                  <h3 id="tableau-projects-title">Tableau Projects</h3>
-                  <div class="highlight-content">
-                      <img src="img/logo-tableau.png" alt="Tableau Logo" class="tableau-logo">
-                      <p id="tableau-description">Personal and Professional (with data changed for client's data security).</p>
-                  </div>
-                  <a href="https://public.tableau.com/app/profile/andr.s.lizarazo.pedraza/vizzes" target="_blank" rel="noopener noreferrer" class="btn btn-outline" id="view-vizz-btn">View Vizz</a>
-              </div>
-
-              <div class="highlight-column certificates-column">
-                  <h3 id="my-certificates-title">My Certificates</h3>
-                  <div class="highlight-content">
-                      <img src="img/AgentesIA.png" alt="Featured Certificate Example" class="certificate-preview">
-                      <!-- <p id="certificates-description">A Glimpse of My Achievements.</p> --> <!-- Opcional: una breve descripción aquí si quieres -->
-                  </div>
-                  <a href="https://andres-lizarazo.github.io/Certificates/" target="_blank" rel="noopener noreferrer" class="btn btn-outline" id="view-certificates-btn">View Certificates</a>
-              </div>
-
-            </div>
-        </div>
-    </section>
-
-    <!-- NUEVA SECCIÓN DE DASHBOARDS POWER BI -->
-    <section id="powerbi-dashboards">
-        <div class="container">
-            <h2 id="powerbi-section-title">Proyectos Destacados en Power BI</h2>
-            <div class="dashboards-grid">
-
-                <div class="dashboard-item">
-                    <a href="https://app.powerbi.com/groups/me/reports/ea137f30-7c69-4e6d-a0e3-fa4cbb9da501/3089d4a2ee1401a429cc?experience=power-bi" target="_blank" rel="noopener noreferrer">
-                        <img src="img/ReportedeVentas.png" alt="Reporte de Ventas Power BI" class="dashboard-image">
-                        <h3 class="dashboard-title" id="powerbi-title-1">Análisis de Ventas Globales</h3>
-                    </a>
-                </div>
-
-                <div class="dashboard-item">
-                    <a href="TU_LINK_POWER_BI_2" target="_blank" rel="noopener noreferrer">
-                        <img src="img/powerbi_dashboard_operaciones.png" alt="Dashboard de Operaciones Power BI" class="dashboard-image">
-                        <h3 class="dashboard-title" id="powerbi-title-2">KPIs de Operaciones Logísticas</h3>
-                    </a>
-                </div>
-
-                <div class="dashboard-item">
-                    <a href="TU_LINK_POWER_BI_3" target="_blank" rel="noopener noreferrer">
-                        <img src="img/powerbi_dashboard_clientes.png" alt="Dashboard de Satisfacción de Clientes Power BI" class="dashboard-image">
-                        <h3 class="dashboard-title" id="powerbi-title-3">Seguimiento de Satisfacción del Cliente</h3>
-                    </a>
-                </div>
-
-            </div>
-        </div>
-    </section>
-    <!-- Sección de Contacto -->
-<!-- Sección de Contacto (NUEVA) -->
-    <section id="contacto">
-        <div class="container">
-            <h2 id="contacto-title">Contacto</h2> <!-- Puedes mantener o cambiar este título si prefieres -->
-            <!-- <p id="contacto-intro">Aquí puedes encontrarme:</p> --> <!-- Opcional: un breve intro -->
-
-            <div class="contact-info-grid">
-                <div class="contact-item">
-                    <h4 id="contact-location-label">Location</h4>
-                    <p id="contact-location-value"> Bogota D.C., Colombia</p> <!-- Cambia esto a tu ubicación real -->
-                </div>
-
-                <div class="contact-item">
-                    <h4 id="contact-phone-label">Phone</h4>
-                    <p><a href="https://wa.me/00573219246335" id="contact-phone-value">+57 (321) 924-6335</a></p> <!-- Cambia esto a tu teléfono real -->
-                </div>
-
-                <div class="contact-item">
-                    <h4 id="contact-email-label">Email</h4>
-                    <p><a href="mailto:anlizarazope@gmail.com" id="contact-email-value">anlizarazope@gmail.com</a></p> <!-- Cambia esto a tu email real -->
-                </div>
-
-                <div class="contact-item">
-                    <h4 id="contact-social-label">Social</h4>
-                    <div class="social-icons-contact">
-                        <a href="https://linkedin.com/in/andreslizarazo" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn Profile">
-                            <!-- Usa un SVG o una librería de iconos como Font Awesome -->
-                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-linkedin"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
-                        </a>
-                        <a href="https://github.com/andres-lizarazo" target="_blank" rel="noopener noreferrer" aria-label="GitHub Profile">
-                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-github"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
-                        </a>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-
-    <footer>
-        <p id="footer-text">© 2025 Andrés Lizarazo. Todos los derechos reservados.</p>
-        <!-- Opcional: Añade enlaces a tus redes (LinkedIn, GitHub) -->
-        <!-- <p>
-            <a href="https://linkedin.com/in/tu_usuario" target="_blank">LinkedIn</a> |
-            <a href="https://github.com/tu_usuario" target="_blank">GitHub</a>
-        </p> -->
-    </footer>
-
-    <script src="scripts.js"></script>
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>© 2026 Andrés Lizarazo</p>
+    </div>
+  </footer>
 </body>
 </html>
