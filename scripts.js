@@ -35,6 +35,8 @@ const ES = {
   "bg.edu.v": "Ingeniero Industrial, Universidad Nacional de Colombia",
   "bg.lang": "Idiomas",
   "bg.lang.v": "Español (nativo), inglés (avanzado)",
+  "bg.certs": "Certificaciones",
+  "bg.certs.v": "Cursos de datos, BI, cloud e IA",
   "contact.title": "Contacto",
   "contact.p": "El correo es la forma más rápida de contactarme. Estoy en Bogotá (GMT−5).",
 };
