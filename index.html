@@ -53,15 +53,28 @@
 
   <main id="main">
     <section class="hero" aria-labelledby="name">
-      <div class="wrap">
+      <div class="wrap hero-grid">
+        <div>
         <p class="role" data-i18n="hero.role">BI &amp; Analytics Manager · Bogotá, Colombia</p>
         <h1 id="name">Andrés Lizarazo</h1>
         <p class="lead" data-i18n="hero.lead">I make sure every number in a report can be traced back to its source, and I turn single client requests into data products that teams reuse.</p>
         <p class="sub" data-i18n="hero.sub">5+ years in data across commercial, analytics, and data engineering roles. Today I work between US clients and an analytics team in Bogotá.</p>
         <div class="actions">
-          <a class="btn" href="mailto:anlizarazope@gmail.com" data-i18n="hero.email">Email me</a>
+          <a class="btn" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=anlizarazope@gmail.com" target="_blank" rel="noopener noreferrer" data-i18n="hero.email">Send me an email</a>
           <a href="https://www.linkedin.com/in/andreslizarazo" target="_blank" rel="noopener noreferrer" data-i18n="hero.linkedin">LinkedIn profile</a>
         </div>
+        </div>
+        <svg class="lineage" viewBox="0 0 448 424" role="img" aria-labelledby="lineage-title">
+          <title id="lineage-title" data-i18n="fig.title">Many data sources narrow to shared definitions and then to one number. One path is highlighted, from the number back to its source.</title>
+          <path class="path" d="M24 48C24 118 90 118 90 188M67.5 48C67.5 118 90 118 90 188M111 48C111 118 90 118 90 188M154.5 48C154.5 118 175 118 175 188M198 48C198 118 175 118 175 188M241.5 48C241.5 118 260 118 260 188M328.5 48C328.5 118 260 118 260 188M372 48C372 118 345 118 345 188M415.5 48C415.5 118 345 118 345 188M90 188C90 254 220 254 220 320M175 188C175 254 220 254 220 320M345 188C345 254 220 254 220 320"/>
+          <g class="dots"><circle cx="24" cy="48" r="4"/><circle cx="67.5" cy="48" r="4"/><circle cx="111" cy="48" r="4"/><circle cx="154.5" cy="48" r="4"/><circle cx="198" cy="48" r="4"/><circle cx="241.5" cy="48" r="4"/><circle cx="328.5" cy="48" r="4"/><circle cx="372" cy="48" r="4"/><circle cx="415.5" cy="48" r="4"/><circle cx="90" cy="188" r="5"/><circle cx="175" cy="188" r="5"/><circle cx="345" cy="188" r="5"/></g>
+          <path class="path traced" d="M285 48C285 118 260 118 260 188M260 188C260 254 220 254 220 320"/>
+          <g class="dots traced"><circle cx="285" cy="48" r="6"/><circle cx="260" cy="188" r="7"/><circle cx="220" cy="320" r="9"/></g>
+          <text class="label" x="20" y="20" data-i18n="fig.sources">10+ sources</text>
+          <text class="label" x="362" y="193" data-i18n="fig.defs">Definitions</text>
+          <text class="big" x="220" y="376" text-anchor="middle" data-i18n="fig.number">One number</text>
+          <text class="label" x="220" y="404" text-anchor="middle" data-i18n="fig.trace">traceable to its source</text>
+        </svg>
       </div>
     </section>
 
@@ -71,7 +84,7 @@
           <span class="num" aria-hidden="true">01</span>
           <h2 id="focus-title" data-i18n="focus.title">What I focus on</h2>
         </div>
-        <ul class="rows">
+        <ul class="rows focus">
           <li>
             <h3 data-i18n="focus.1.t">Data quality</h3>
             <p data-i18n="focus.1.d">Zero defect reporting. Every dashboard is reconciled against its raw sources before a client sees it.</p>
@@ -92,7 +105,7 @@
       </div>
     </section>
 
-    <section class="section" id="results" aria-labelledby="results-title">
+    <section class="section band" id="results" aria-labelledby="results-title">
       <div class="wrap">
         <div class="section-head">
           <span class="num" aria-hidden="true">02</span>
@@ -115,29 +128,29 @@
       </div>
     </section>
 
-    <section class="section" id="stack" aria-labelledby="stack-title">
+    <section class="section stacked" id="stack" aria-labelledby="stack-title">
       <div class="wrap">
         <div class="section-head">
           <span class="num" aria-hidden="true">03</span>
           <h2 id="stack-title" data-i18n="stack.title">Tools I work with</h2>
         </div>
         <div>
-          <dl class="facts">
+          <dl class="columns">
             <div>
               <dt data-i18n="stack.bi">BI &amp; analytics</dt>
-              <dd>Power BI, Tableau, Looker, Excel</dd>
+              <dd>Power BI</dd><dd>Tableau</dd><dd>Looker</dd><dd>Excel</dd>
             </div>
             <div>
               <dt data-i18n="stack.cloud">Cloud &amp; warehousing</dt>
-              <dd>Google Cloud, BigQuery, Azure, PostgreSQL</dd>
+              <dd>Google Cloud</dd><dd>BigQuery</dd><dd>Azure</dd><dd>PostgreSQL</dd>
             </div>
             <div>
               <dt data-i18n="stack.de">Data engineering</dt>
-              <dd>SQL, Python, Pandas, Apache Airflow, n8n</dd>
+              <dd>SQL</dd><dd>Python</dd><dd>Pandas</dd><dd>Apache Airflow</dd><dd>n8n</dd>
             </div>
             <div>
               <dt data-i18n="stack.workflow">Workflow</dt>
-              <dd>Git, GitHub, Docker, Jupyter</dd>
+              <dd>Git</dd><dd>GitHub</dd><dd>Docker</dd><dd>Jupyter</dd>
             </div>
           </dl>
           <p class="note" data-i18n="stack.note">Currently deepening: the Azure data platform, Spark, and Databricks.</p>
@@ -168,7 +181,7 @@
       </div>
     </section>
 
-    <section class="section" id="contact" aria-labelledby="contact-title">
+    <section class="section band" id="contact" aria-labelledby="contact-title">
       <div class="wrap">
         <div class="section-head">
           <span class="num" aria-hidden="true">05</span>
@@ -176,7 +189,12 @@
         </div>
         <div>
           <p class="contact-intro" data-i18n="contact.p">Email is the fastest way to reach me. I'm in Bogotá (GMT−5).</p>
-          <a class="email" href="mailto:anlizarazope@gmail.com">anlizarazope@gmail.com</a>
+          <a class="email" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=anlizarazope@gmail.com" target="_blank" rel="noopener noreferrer">anlizarazope@gmail.com</a>
+          <div class="actions">
+            <a class="btn" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=anlizarazope@gmail.com" target="_blank" rel="noopener noreferrer" data-i18n="contact.write">Write an email</a>
+            <button class="btn btn-quiet" type="button" id="copy-email" data-i18n="contact.copy">Copy address</button>
+            <span class="copied" id="copied" role="status"></span>
+          </div>
           <ul class="links">
             <li><a href="https://www.linkedin.com/in/andreslizarazo" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
             <li><a href="https://github.com/andres-lizarazo" target="_blank" rel="noopener noreferrer">GitHub</a></li>

@@ -9,8 +9,13 @@ const ES = {
   "hero.role": "Manager de BI y Analytics · Bogotá, Colombia",
   "hero.lead": "Me aseguro de que cada cifra de un reporte se pueda rastrear hasta su fuente, y convierto pedidos puntuales de clientes en productos de datos que los equipos reutilizan.",
   "hero.sub": "Más de 5 años en datos, en roles comerciales, de analítica y de ingeniería de datos. Hoy trabajo entre clientes de Estados Unidos y un equipo de analytics en Bogotá.",
-  "hero.email": "Escríbeme",
+  "hero.email": "Escríbeme un correo",
   "hero.linkedin": "Perfil de LinkedIn",
+  "fig.title": "Muchas fuentes de datos se reducen a definiciones comunes y luego a una sola cifra. Un camino está resaltado, desde la cifra hasta su fuente.",
+  "fig.sources": "Más de 10 fuentes",
+  "fig.defs": "Definiciones",
+  "fig.number": "Una sola cifra",
+  "fig.trace": "rastreable hasta su fuente",
   "focus.title": "En qué me enfoco",
   "focus.1.t": "Calidad de datos",
   "focus.1.d": "Reportes sin errores. Cada tablero se concilia contra sus fuentes crudas antes de que lo vea un cliente.",
@@ -39,6 +44,8 @@ const ES = {
   "bg.certs.v": "Cursos de datos, BI, cloud e IA",
   "contact.title": "Contacto",
   "contact.p": "El correo es la forma más rápida de contactarme. Estoy en Bogotá (GMT−5).",
+  "contact.write": "Escribir un correo",
+  "contact.copy": "Copiar correo",
 };
 
 const META_ES = {
@@ -102,6 +109,47 @@ for (const button of langButtons) {
     saveLang(button.dataset.lang);
   });
 }
+
+// The email links open a Gmail draft, because mailto does nothing on a computer
+// with no mail app set up. Phones always have one, so there they use mailto.
+if (window.matchMedia("(pointer: coarse)").matches) {
+  for (const link of document.querySelectorAll('a[href^="https://mail.google.com/"]')) {
+    link.href = "mailto:anlizarazope@gmail.com";
+    link.removeAttribute("target");
+  }
+}
+
+// Copying works for visitors who use neither Gmail nor a desktop mail app.
+const copyButton = document.getElementById("copy-email");
+const copied = document.getElementById("copied");
+async function copyText(text) {
+  try {
+    await navigator.clipboard.writeText(text);
+    return true;
+  } catch {
+    // The clipboard API can be blocked; the older selection copy often still works.
+    const field = document.createElement("textarea");
+    field.value = text;
+    field.style.position = "fixed";
+    field.style.opacity = "0";
+    document.body.append(field);
+    field.select();
+    const ok = document.execCommand("copy");
+    field.remove();
+    copyButton.focus({ preventScroll: true });
+    return ok;
+  }
+}
+
+copyButton.addEventListener("click", async () => {
+  const es = document.documentElement.lang === "es";
+  if (await copyText("anlizarazope@gmail.com")) {
+    copied.textContent = es ? "Correo copiado" : "Address copied";
+  } else {
+    copied.textContent = es ? "No se pudo copiar. Selecciona el correo de arriba." : "Couldn't copy. Select the address above.";
+  }
+  setTimeout(() => { copied.textContent = ""; }, 4000);
+});
 
 // Mark the nav link of the section currently in the middle of the viewport.
 const navLinks = new Map(
